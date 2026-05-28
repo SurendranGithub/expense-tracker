@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment files
+.env
+.env.development
+.env.production
+
+# Build output
+dist/
+build/
+
+# Prisma
+*.db
+*.db-journal
+/generated/prisma
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
